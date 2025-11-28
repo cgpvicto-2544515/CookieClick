@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cookie Clicker</title>
+    <link rel="stylesheet" href="./style.css">
+    <script defer src="./script.js"></script>
+    <link rel="icon" href="./assets/favicon/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div id="zone-jeu" class="side-to-side">
+
+        <div id="cookie-zone">
+            <h1 id="amount">0 biscuits</h1>
+            <p id="per-sec">par seconde : 0</p>
+            <p id="per-click">par click : 1</p>
+            <img src="./assets/img/cookie.png" alt="cookie" width="250px" id="cookie" tabindex="0" class="click">
+        </div>
+
+
+        <div id="shop-zone">
+            <h2 id="shop-name">Boutique</h2>
+
+            <div id="buy-cursor" class="side-to-side cursor-unavailable shop click">
+                <img src="./assets/img/curseur.png" alt="cursors" width="50px" height="50px" class="button-icon">
+                <div class="bouton-text">
+                    <h3>Ajout Curseur</h3>
+                    <h4 class="brown" id="cursor-price">50 biscuits</h4>
+                </div>
+                <h1 id="cursor-amount">0</h1>
+            </div>
+
+            <div id="buy-upgrade" class="side-to-side upgrade-unavailable shop click">
+                <img src="./assets/img/mouse.png" alt="mouse" width="50px" height="50px" class="button-icon">
+                <div class="bouton-text">
+                    <h3>Ajout Curseur</h3>
+                    <h4 class="brown" id="upgrade-price">100 biscuits</h4>
+                </div>
+                <h1 id="upgrade-amount">0</h1>
+            </div>
+
+            <div id="bottom-stuff" class="side-to-side">
+                <small>Ali Meliane | 2025</small>
+                <button id="save">Sauvegarder</button>
+                
+            </div>
+        </div>
+    </div>
+    <p id="save-message" class="invisible">Sauvegardé avec succés</p>
+    <button id="delete">Supprimer la sauvegarde</button>
+</body>
+</html>

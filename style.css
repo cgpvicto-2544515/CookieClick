@@ -1,0 +1,129 @@
+h1, p, h2, h3, h4 {
+    margin: 5px;
+}
+h2 {
+    margin-bottom: 30px;
+}
+body {
+    background-image: url(./assets/img/background.jpg);
+    background-size:cover
+}
+
+#zone-jeu {
+    display: flex;
+	justify-content: center;
+    margin: 5rem auto;
+    max-width: 550px;
+    backdrop-filter: blur(20px);
+    border-radius: 15px;
+    border-color: white;
+    border-style: solid;
+    border-width: thin;
+}
+
+.side-to-side {
+    display: flex;
+    justify-content: center;
+}
+
+.up-and-down {
+    display: flex;
+    align-content: center;
+}
+
+#cookie-zone {
+    border-right-style: solid;
+    text-align: center;
+    padding-right: 10px;
+}
+
+
+
+.brown {
+    color: brown;
+}
+
+#buy-cursor {
+    border-radius: 15px;
+}
+
+.cursor-canbuy {
+    background-color: chocolate;
+}
+.cursor-unavailable {
+    background-color: coral;
+}
+
+#buy-upgrade {
+    border-radius: 15px;
+}
+
+.upgrade-canbuy {
+    background-color: antiquewhite;
+}
+.upgrade-unavailable {
+    background-color: dimgrey;
+}
+
+#cookie:active {
+    animation: focus 0.1s ease 0s 1 normal forwards;
+}
+
+#cookie:not(:active) {
+    animation: unfocus 0.1s ease 0s 1 normal forwards;
+}
+
+@keyframes focus {
+	0% {
+		transform: scale(1);
+	}
+
+	100% {
+		transform: scale(1.1);
+	}
+}
+@keyframes unfocus {
+	0% {
+		transform: scale(1.1);
+	}
+
+	100% {
+		transform: scale(1);
+	}
+}
+
+.shop {
+    margin: 10px;
+}
+
+button {
+    margin-left: 10px;
+    background-image: linear-gradient(chocolate, antiquewhite);
+    border-radius: 6px;
+}
+
+
+#bottom-stuff {
+    margin-left: 10px;
+    margin-top: 100px;
+}
+
+.click:hover {
+    cursor: pointer;
+}
+
+.invisible {
+    visibility: hidden;
+}
+
+#save-message {
+    color: antiquewhite;
+    text-align: center;
+    text-shadow: chocolate 1px 0 10px;
+}
+
+#delete {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+}
